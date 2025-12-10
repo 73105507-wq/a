@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#0f172a">
+    <title>Ing. [Tu Nombre] | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="page-transition-layer"></div>
+
+    <nav class="navbar">
+        <div class="logo">&lt;Dev<span class="highlight">System</span>/&gt;</div>
+        
+        <div class="nav-menu" id="nav-menu">
+            <ul class="nav-list">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#habilidades" class="nav-link">Stack</a></li>
+                <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <div class="nav-close" id="nav-close">
+                <i class="fas fa-times"></i>
+            </div>
+        </div>
+
+        <div class="nav-btns">
+            <button id="theme-toggle" class="btn-icon">
+                <i class="fas fa-moon"></i>
+            </button>
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section id="inicio" class="hero section">
+            <div class="container grid-hero">
+                <div class="hero-content">
+                    <div class="badge-container">
+                        <span class="badge">Ingeniería de Sistemas</span>
+                    </div>
+                    <h1>Diseñando <br> <span class="txt-type" data-wait="2000" data-words='["Sistemas Robustos", "Interfaces Ágiles", "Futuro Digital"]'></span></h1>
+                    <p class="hero-subtitle">Desarrollo soluciones escalables donde el rendimiento del backend se encuentra con la elegancia del frontend.</p>
+                    
+                    <div class="cta-group">
+                        <a href="#contacto" class="btn btn-primary nav-link">Contactar <i class="fas fa-paper-plane"></i></a>
+                        <a href="#proyectos" class="btn btn-outline nav-link">Ver Portafolio</a>
+                    </div>
+                </div>
+                
+                <div class="hero-img-wrapper">
+                    <div class="blob"></div>
+                    <img src="imagenes/perfil.jpg" alt="Perfil" class="profile-pic">
+                    <div class="float-card float-1"><i class="fab fa-python"></i> Backend</div>
+                    <div class="float-card float-2"><i class="fab fa-react"></i> Frontend</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades" class="section">
+            <h2 class="section-title">Arquitectura & Stack</h2>
+            <div class="container grid-skills">
+                <div class="skill-card">
+                    <i class="fas fa-database icon-skill"></i>
+                    <h3>Backend & Data</h3>
+                    <p>Diseño de APIs RESTful y modelado de bases de datos SQL/NoSQL.</p>
+                    <div class="tags">
+                        <span>Node.js</span><span>SQL Server</span><span>MongoDB</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-code icon-skill"></i>
+                    <h3>Frontend Moderno</h3>
+                    <p>Interfaces reactivas y experiencias de usuario fluidas (SPA).</p>
+                    <div class="tags">
+                        <span>React</span><span>CSS Grid</span><span>TypeScript</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-cloud icon-skill"></i>
+                    <h3>DevOps & Cloud</h3>
+                    <p>Despliegue continuo y administración de servidores.</p>
+                    <div class="tags">
+                        <span>AWS</span><span>Docker</span><span>Git</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyectos" class="section">
+            <h2 class="section-title">Ingeniería Aplicada</h2>
+            <div class="container grid-projects">
+                <article class="project-card">
+                    <div class="project-header">
+                        <i class="far fa-folder-open"></i>
+                        <div class="links">
+                            <a href="#"><i class="fab fa-github"></i></a>
+                            <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <h3>Sistema de Gestión ERP</h3>
+                    <p>Plataforma integral para gestión de inventarios y facturación en tiempo real.</p>
+                    <ul class="tech-list">
+                        <li>C# .NET</li>
+                        <li>Angular</li>
+                        <li>Azure</li>
+                    </ul>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-header">
+                        <i class="fas fa-mobile-alt"></i>
+                        <div class="links">
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3>App de Finanzas IA</h3>
+                    <p>Aplicación móvil que predice gastos futuros usando algoritmos de ML.</p>
+                    <ul class="tech-list">
+                        <li>Python</li>
+                        <li>Flutter</li>
+                        <li>TensorFlow</li>
+                    </ul>
+                </article>
+
+                 <article class="project-card">
+                    <div class="project-header">
+                        <i class="fas fa-shield-alt"></i>
+                        <div class="links">
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3>CyberSecurity Dashboard</h3>
+                    <p>Monitor de red para detectar anomalías de tráfico en tiempo real.</p>
+                    <ul class="tech-list">
+                        <li>Linux</li>
+                        <li>Bash</li>
+                        <li>Grafana</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacto" class="section">
+            <h2 class="section-title">Iniciemos un Proyecto</h2>
+            <div class="container contact-wrapper">
+                <form id="contact-form" class="glass-form">
+                    <div class="form-group">
+                        <label>Nombre Completo</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Correo Electrónico</label>
+                        <input type="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Mensaje</label>
+                        <textarea rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Ingeniería & Desarrollo. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
